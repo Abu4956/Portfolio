@@ -1,18 +1,49 @@
-# React + Vite
+# Abu Obaida | Software Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live site:** [portfolio-eight-brown-28.vercel.app](https://portfolio-eight-brown-28.vercel.app/)
 
-Currently, two official plugins are available:
+A personal portfolio site for **Abu Obaida**, a Software Developer based in New Delhi, India, showcasing experience in building scalable web applications and intelligent systems.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Overview
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+This portfolio presents a full-stack developer profile centered around:
 
-Note: This will impact Vite dev & build performances.
+- **Full-Stack Development** — React.js, Node.js, and modern JavaScript/TypeScript tooling
+- **Python & Applied ML** — real-world projects combining software engineering with machine learning
+- **Scalable Web Applications** — production-ready builds with clean architecture and deployment experience
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🖥️ Tech Stack
+
+- **Frontend:** React.js
+- **Backend:** Node.js
+- **Languages:** Python, JavaScript, TypeScript
+- **Hosting/Deployment:** Vercel
+
+---
+
+## 📌 Highlights
+
+The portfolio is built to reflect real, deployed work rather than just a skills list — including:
+
+- Full-stack applications built and shipped independently
+- Applied machine learning / computer vision projects
+- Freelance and internship experience in production environments
+
+---
+
+## 📬 Contact & Links
+
+- **Portfolio:** [portfolio-eight-brown-28.vercel.app](https://portfolio-eight-brown-28.vercel.app/)
+- **GitHub:** [github.com/Abu4956](https://github.com/Abu4956)
+- **LinkedIn:** [linkedin.com/in/abuobaidaa](https://www.linkedin.com/in/abuobaidaa/)
+
+---
+
+*Built and deployed by Abu Obaida.*
+
+> **Note:** A screenshot of the live site can be added here once available —
+> `![Portfolio homepage](./screenshots/homepage.png)`
